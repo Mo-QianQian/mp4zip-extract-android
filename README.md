@@ -6,7 +6,7 @@
 
 ## 项目来源
 
-该项目企划与来源来自于我的另一个仓库(https://github.com/Mo-QianQian/gitcode/blob/main/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E9%80%9A%E8%BF%87termux%E6%8F%90%E5%8F%96%E6%B7%B7%E6%B7%86mp4%E5%86%85%E5%B5%8Czip%E6%96%B9%E6%B3%95.txt)
+该项目企划与来源来自于我的另一个仓库 是一个面向linux或手机上Termux的教程[文档](https://github.com/Mo-QianQian/gitcode/blob/main/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E9%80%9A%E8%BF%87termux%E6%8F%90%E5%8F%96%E6%B7%B7%E6%B7%86mp4%E5%86%85%E5%B5%8Czip%E6%96%B9%E6%B3%95.txt)
 
 ## 用途
 
